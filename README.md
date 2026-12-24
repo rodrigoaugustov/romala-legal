@@ -10,6 +10,7 @@ history from the Romala codebase.
 ## Pages
 
 - [Privacy Policy (pt-BR)](privacy/) — https://rodrigoaugustov.github.io/romala-legal/privacy/
+- [Purchase Terms (pt-BR)](terms/) — https://rodrigoaugustov.github.io/romala-legal/terms/
 
 ## Contact
 
